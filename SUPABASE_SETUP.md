@@ -1,5 +1,7 @@
 # Supabase waitlist setup
 
+**Public site:** after Supabase is configured, deploy with [DEPLOY.md](./DEPLOY.md) to get a shareable link (Vercel).
+
 ## 1. Create a Supabase project
 
 1. Go to [https://supabase.com](https://supabase.com) and create a project.
