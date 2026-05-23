@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --purple-brand: #6a3fd4;
+    --purple-muted: #5f5888;
+    --lavender-soft: #e8e4f2;
+    --lavender-mist: #f3f0f9;
+  }
+
+  html {
+    font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    overflow: hidden;
+    color: #070a3d;
+    background:
+      radial-gradient(ellipse 110% 70% at 22% -8%, rgba(243, 240, 249, 0.7), transparent 62%),
+      radial-gradient(ellipse 85% 55% at 82% 4%, rgba(210, 200, 228, 0.22), transparent 58%),
+      #ffffff;
+  }
+
+  #root {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+  }
+}
+
+@layer utilities {
+  .text-navy {
+    color: #070a3d;
+  }
+  .text-muted-lavender {
+    color: #6b5ca5;
+  }
+  .text-soft-gray {
+    color: #8b8ea3;
+  }
+  .text-purple-brand {
+    color: var(--purple-brand);
+  }
+  .text-purple-muted {
+    color: var(--purple-muted);
+  }
+  .bg-lavender-soft {
+    background-color: var(--lavender-soft);
+  }
+  .border-lavender-soft {
+    border-color: var(--lavender-soft);
+  }
+  .cta-gradient {
+    background: linear-gradient(135deg, #7f6bc8 0%, #6354b0 50%, #54479a 100%);
+  }
+  .cta-glow {
+    box-shadow:
+      0 12px 32px rgba(100, 75, 175, 0.28),
+      0 4px 12px rgba(82, 62, 145, 0.2),
+      inset 0 1px 0 rgba(255, 255, 255, 0.35);
+  }
+  .cta-glow:hover {
+    box-shadow:
+      0 18px 44px rgba(100, 75, 175, 0.36),
+      0 6px 18px rgba(82, 62, 145, 0.26),
+      inset 0 1px 0 rgba(255, 255, 255, 0.42);
+  }
+  .gradient-top {
+    background:
+      radial-gradient(ellipse 130% 90% at 28% -12%, rgba(243, 240, 249, 0.55), transparent 68%),
+      radial-gradient(ellipse 100% 65% at 78% 2%, rgba(218, 208, 232, 0.18), transparent 62%),
+      radial-gradient(ellipse 85% 50% at 50% 0%, rgba(250, 248, 253, 0.4), transparent 72%);
+  }
+  .gradient-bottom {
+    background:
+      radial-gradient(ellipse 90% 50% at 50% 0%, rgba(238, 234, 246, 0.16), transparent 72%),
+      radial-gradient(ellipse 80% 45% at 50% 100%, rgba(232, 226, 242, 0.2), transparent 68%),
+      linear-gradient(
+        180deg,
+        #ffffff 0%,
+        #fdfcfe 22%,
+        #f9f8fc 55%,
+        #f6f4fa 82%,
+        #f3f1f8 100%
+      );
+  }
+  .gradient-bottom-bleed {
+    left: 50%;
+    right: auto;
+    width: 100vw;
+    min-width: 100vw;
+    transform: translateX(-50%);
+  }
+  .beta-modal-card {
+    box-shadow:
+      0 24px 48px rgba(100, 75, 175, 0.2),
+      0 8px 24px rgba(82, 62, 145, 0.12),
+      inset 0 1px 0 rgba(255, 255, 255, 0.95),
+      0 0 0 1px rgba(232, 228, 242, 0.85);
+  }
+  .beta-input:focus {
+    border-color: var(--purple-brand);
+    box-shadow: 0 0 0 3px rgba(106, 63, 212, 0.14);
+  }
+}
